@@ -1,0 +1,30 @@
+[2025-11-09 10:43:07] ================= Starting Backup =================
+[2025-11-09 10:43:07] Date: 2025-11-09_10-43
+[2025-11-09 10:43:07] Source: /home/utkarsh
+[2025-11-09 10:43:07] Excluding: /home/utkarsh/maint_suite/maint_backups /home/utkarsh/maint_suite/maint_logs /home/utkarsh/.cache /home/utkarsh/.local/share/Trash /home/utkarsh/node_modules /proc /sys /dev /run /tmp /mnt
+[2025-11-09 10:43:07] Creating temporary archive at /tmp/backup-2025-11-09_10-43.tar.gz ...
+tar: Removing leading `/' from member names
+[2025-11-09 10:43:07] Created temporary archive successfully.
+[2025-11-09 10:43:07] Backup successfully saved to /home/utkarsh/maint_suite/maint_backups/backup-2025-11-09_10-43.tar.gz
+[2025-11-09 10:43:07] Cleaning up backups older than 7 days...
+[2025-11-09 10:43:07] ================= Backup Completed =================
+[2025-11-09 10:47:03] ================= Starting Backup =================
+[2025-11-09 10:47:03] Date: 2025-11-09_10-47
+[2025-11-09 10:47:03] Source: /home/utkarsh
+[2025-11-09 10:47:03] Excluding: /home/utkarsh/maint_suite/maint_backups /home/utkarsh/maint_suite/maint_logs /home/utkarsh/.cache /home/utkarsh/.local/share/Trash /home/utkarsh/node_modules /proc /sys /dev /run /tmp /mnt
+[2025-11-09 10:47:03] Creating temporary archive at /tmp/backup-2025-11-09_10-47.tar.gz ...
+tar: Removing leading `/' from member names
+[2025-11-09 10:47:03] Created temporary archive successfully.
+[2025-11-09 10:47:03] Backup successfully saved to /home/utkarsh/maint_suite/maint_backups/backup-2025-11-09_10-47.tar.gz
+[2025-11-09 10:47:03] Cleaning up backups older than 7 days...
+[2025-11-09 10:47:03] ================= Backup Completed =================
+[2025-11-09 10:48:29] ================= Starting Backup =================
+[2025-11-09 10:48:29] Date: 2025-11-09_10-48
+[2025-11-09 10:48:29] Source: /home/utkarsh
+[2025-11-09 10:48:29] Excluding: /home/utkarsh/maint_suite/maint_backups /home/utkarsh/maint_suite/maint_logs /home/utkarsh/.cache /home/utkarsh/.local/share/Trash /home/utkarsh/node_modules /proc /sys /dev /run /tmp /mnt
+[2025-11-09 10:48:29] Creating temporary archive at /tmp/backup-2025-11-09_10-48.tar.gz ...
+tar: Removing leading `/' from member names
+[2025-11-09 10:48:29] Created temporary archive successfully.
+[2025-11-09 10:48:29] Backup successfully saved to /home/utkarsh/maint_suite/maint_backups/backup-2025-11-09_10-48.tar.gz
+[2025-11-09 10:48:29] Cleaning up backups older than 7 days...
+[2025-11-09 10:48:29] ================= Backup Completed =================

@@ -1,0 +1,69 @@
+[2025-11-09 10:46:23] Starting log monitor for /var/log/syslog
+[2025-11-09 10:46:23] Pattern matches found in /var/log/syslog (top 20 lines):
+2025-11-09T10:39:28.578037+00:00 LAPTOP-18794N7R kernel: Failed to register legacy timer interrupt
+2025-11-09T10:39:28.578233+00:00 LAPTOP-18794N7R systemd[1]: apport-autoreport.path - Process error reports when automatic reporting is enabled (file watch) was skipped because of an unmet condition check (ConditionPathExists=/var/lib/apport/autoreport).
+2025-11-09T10:39:28.578242+00:00 LAPTOP-18794N7R systemd[1]: apport-autoreport.timer - Process error reports when automatic reporting is enabled (timer based) was skipped because of an unmet condition check (ConditionPathExists=/var/lib/apport/autoreport).
+2025-11-09T10:39:28.578337+00:00 LAPTOP-18794N7R kernel: ACPI: _OSC evaluation for CPUs failed, trying _PDC
+2025-11-09T10:39:28.578559+00:00 LAPTOP-18794N7R kernel: RAS: Correctable Errors collector initialized.
+2025-11-09T10:39:28.578742+00:00 LAPTOP-18794N7R kernel: WSL (269) ERROR: CheckConnection: connect() failed: 101
+2025-11-09T10:39:28.578744+00:00 LAPTOP-18794N7R kernel: misc dxg: dxgk: dxgkio_is_feature_enabled: Ioctl failed: -22
+2025-11-09T10:39:28.578745+00:00 LAPTOP-18794N7R kernel: misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+2025-11-09T10:39:28.578747+00:00 LAPTOP-18794N7R kernel: message repeated 2 times: [ misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22]
+2025-11-09T10:39:28.578748+00:00 LAPTOP-18794N7R kernel: misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -2
+2025-11-09T10:39:28.578752+00:00 LAPTOP-18794N7R kernel: misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+2025-11-09T10:39:28.578754+00:00 LAPTOP-18794N7R kernel: message repeated 2 times: [ misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22]
+2025-11-09T10:39:28.578754+00:00 LAPTOP-18794N7R kernel: misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -2
+2025-11-09T10:39:28.578756+00:00 LAPTOP-18794N7R kernel: Failed to connect to bus: No such file or directory
+2025-11-09T10:39:28.724082+00:00 LAPTOP-18794N7R snapd[200]: helpers.go:159: error trying to compare the snap system key: system-key missing on disk
+2025-11-09T10:43:55.851152+00:00 LAPTOP-18794N7R python3[708]: ["2025-11-09T10:43:55.850", "WARNING", "ubuntupro.system", "get_kernel_info", 166, "failed to process /proc/version_signature.", {}]
+2025-11-09T10:43:55.852645+00:00 LAPTOP-18794N7R python3[708]: ["2025-11-09T10:43:55.852", "WARNING", "ubuntupro.system", "get_kernel_info", 175, "Failed to parse kernel: 6.6.87.2-microsoft-standard-WSL2", {}]
+2025-11-09T10:43:57.081538+00:00 LAPTOP-18794N7R python3[708]: ["2025-11-09T10:43:57.080", "WARNING", "ubuntupro.livepatch", "on_supported_kernel", 334, "unable to determine enough kernel information to check livepatch support", {}]
+2025-11-09T10:45:42.963526+00:00 LAPTOP-18794N7R wsl-pro-service[2333]: #033[33mWARNING#033[0m Could not ensure valid Landscape configuration: could not ensure valid Landscape configuration: could not register distro to Landscape: could not enable Landscape: /usr/bin/landscape-config: error: exit status 2.
+2025-11-09T10:45:42.963748+00:00 LAPTOP-18794N7R wsl-pro-service[2333]: landscape-config: error: no such option: --register-if-needed
+[2025-11-09 10:46:23] Log monitor finished
+[2025-11-09 10:48:03] Starting log monitor for /var/log/syslog
+[2025-11-09 10:48:03] Pattern matches found in /var/log/syslog (top 20 lines):
+2025-11-09T10:39:28.578037+00:00 LAPTOP-18794N7R kernel: Failed to register legacy timer interrupt
+2025-11-09T10:39:28.578233+00:00 LAPTOP-18794N7R systemd[1]: apport-autoreport.path - Process error reports when automatic reporting is enabled (file watch) was skipped because of an unmet condition check (ConditionPathExists=/var/lib/apport/autoreport).
+2025-11-09T10:39:28.578242+00:00 LAPTOP-18794N7R systemd[1]: apport-autoreport.timer - Process error reports when automatic reporting is enabled (timer based) was skipped because of an unmet condition check (ConditionPathExists=/var/lib/apport/autoreport).
+2025-11-09T10:39:28.578337+00:00 LAPTOP-18794N7R kernel: ACPI: _OSC evaluation for CPUs failed, trying _PDC
+2025-11-09T10:39:28.578559+00:00 LAPTOP-18794N7R kernel: RAS: Correctable Errors collector initialized.
+2025-11-09T10:39:28.578742+00:00 LAPTOP-18794N7R kernel: WSL (269) ERROR: CheckConnection: connect() failed: 101
+2025-11-09T10:39:28.578744+00:00 LAPTOP-18794N7R kernel: misc dxg: dxgk: dxgkio_is_feature_enabled: Ioctl failed: -22
+2025-11-09T10:39:28.578745+00:00 LAPTOP-18794N7R kernel: misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+2025-11-09T10:39:28.578747+00:00 LAPTOP-18794N7R kernel: message repeated 2 times: [ misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22]
+2025-11-09T10:39:28.578748+00:00 LAPTOP-18794N7R kernel: misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -2
+2025-11-09T10:39:28.578752+00:00 LAPTOP-18794N7R kernel: misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+2025-11-09T10:39:28.578754+00:00 LAPTOP-18794N7R kernel: message repeated 2 times: [ misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22]
+2025-11-09T10:39:28.578754+00:00 LAPTOP-18794N7R kernel: misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -2
+2025-11-09T10:39:28.578756+00:00 LAPTOP-18794N7R kernel: Failed to connect to bus: No such file or directory
+2025-11-09T10:39:28.724082+00:00 LAPTOP-18794N7R snapd[200]: helpers.go:159: error trying to compare the snap system key: system-key missing on disk
+2025-11-09T10:43:55.851152+00:00 LAPTOP-18794N7R python3[708]: ["2025-11-09T10:43:55.850", "WARNING", "ubuntupro.system", "get_kernel_info", 166, "failed to process /proc/version_signature.", {}]
+2025-11-09T10:43:55.852645+00:00 LAPTOP-18794N7R python3[708]: ["2025-11-09T10:43:55.852", "WARNING", "ubuntupro.system", "get_kernel_info", 175, "Failed to parse kernel: 6.6.87.2-microsoft-standard-WSL2", {}]
+2025-11-09T10:43:57.081538+00:00 LAPTOP-18794N7R python3[708]: ["2025-11-09T10:43:57.080", "WARNING", "ubuntupro.livepatch", "on_supported_kernel", 334, "unable to determine enough kernel information to check livepatch support", {}]
+2025-11-09T10:45:42.963526+00:00 LAPTOP-18794N7R wsl-pro-service[2333]: #033[33mWARNING#033[0m Could not ensure valid Landscape configuration: could not ensure valid Landscape configuration: could not register distro to Landscape: could not enable Landscape: /usr/bin/landscape-config: error: exit status 2.
+2025-11-09T10:45:42.963748+00:00 LAPTOP-18794N7R wsl-pro-service[2333]: landscape-config: error: no such option: --register-if-needed
+[2025-11-09 10:48:03] Log monitor finished
+[2025-11-09 10:48:33] Starting log monitor for /var/log/syslog
+[2025-11-09 10:48:33] Pattern matches found in /var/log/syslog (top 20 lines):
+2025-11-09T10:39:28.578037+00:00 LAPTOP-18794N7R kernel: Failed to register legacy timer interrupt
+2025-11-09T10:39:28.578233+00:00 LAPTOP-18794N7R systemd[1]: apport-autoreport.path - Process error reports when automatic reporting is enabled (file watch) was skipped because of an unmet condition check (ConditionPathExists=/var/lib/apport/autoreport).
+2025-11-09T10:39:28.578242+00:00 LAPTOP-18794N7R systemd[1]: apport-autoreport.timer - Process error reports when automatic reporting is enabled (timer based) was skipped because of an unmet condition check (ConditionPathExists=/var/lib/apport/autoreport).
+2025-11-09T10:39:28.578337+00:00 LAPTOP-18794N7R kernel: ACPI: _OSC evaluation for CPUs failed, trying _PDC
+2025-11-09T10:39:28.578559+00:00 LAPTOP-18794N7R kernel: RAS: Correctable Errors collector initialized.
+2025-11-09T10:39:28.578742+00:00 LAPTOP-18794N7R kernel: WSL (269) ERROR: CheckConnection: connect() failed: 101
+2025-11-09T10:39:28.578744+00:00 LAPTOP-18794N7R kernel: misc dxg: dxgk: dxgkio_is_feature_enabled: Ioctl failed: -22
+2025-11-09T10:39:28.578745+00:00 LAPTOP-18794N7R kernel: misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+2025-11-09T10:39:28.578747+00:00 LAPTOP-18794N7R kernel: message repeated 2 times: [ misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22]
+2025-11-09T10:39:28.578748+00:00 LAPTOP-18794N7R kernel: misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -2
+2025-11-09T10:39:28.578752+00:00 LAPTOP-18794N7R kernel: misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+2025-11-09T10:39:28.578754+00:00 LAPTOP-18794N7R kernel: message repeated 2 times: [ misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22]
+2025-11-09T10:39:28.578754+00:00 LAPTOP-18794N7R kernel: misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -2
+2025-11-09T10:39:28.578756+00:00 LAPTOP-18794N7R kernel: Failed to connect to bus: No such file or directory
+2025-11-09T10:39:28.724082+00:00 LAPTOP-18794N7R snapd[200]: helpers.go:159: error trying to compare the snap system key: system-key missing on disk
+2025-11-09T10:43:55.851152+00:00 LAPTOP-18794N7R python3[708]: ["2025-11-09T10:43:55.850", "WARNING", "ubuntupro.system", "get_kernel_info", 166, "failed to process /proc/version_signature.", {}]
+2025-11-09T10:43:55.852645+00:00 LAPTOP-18794N7R python3[708]: ["2025-11-09T10:43:55.852", "WARNING", "ubuntupro.system", "get_kernel_info", 175, "Failed to parse kernel: 6.6.87.2-microsoft-standard-WSL2", {}]
+2025-11-09T10:43:57.081538+00:00 LAPTOP-18794N7R python3[708]: ["2025-11-09T10:43:57.080", "WARNING", "ubuntupro.livepatch", "on_supported_kernel", 334, "unable to determine enough kernel information to check livepatch support", {}]
+2025-11-09T10:45:42.963526+00:00 LAPTOP-18794N7R wsl-pro-service[2333]: #033[33mWARNING#033[0m Could not ensure valid Landscape configuration: could not ensure valid Landscape configuration: could not register distro to Landscape: could not enable Landscape: /usr/bin/landscape-config: error: exit status 2.
+2025-11-09T10:45:42.963748+00:00 LAPTOP-18794N7R wsl-pro-service[2333]: landscape-config: error: no such option: --register-if-needed
+[2025-11-09 10:48:33] Log monitor finished
